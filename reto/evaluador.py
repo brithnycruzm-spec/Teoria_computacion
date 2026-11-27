@@ -39,7 +39,7 @@ class EvalVisitor(CalcVisitor):
         if ctx.op.text == '*':
             return izq * der
         if der == 0:
-            print("Error semántico: división por cero.")
+            print("Error semántico: división por cero. Ojito uu")
             return None
         return izq / der
 
